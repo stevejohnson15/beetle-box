@@ -160,6 +160,7 @@ src/beetlebox/
   analysis/         scoring; metrics -> emcomkit, prereg -> frozenprereg
   mech/             mechanistic sub-stack (E4 grokking transformer)
 experiments/        one directory per experiment (E1–E6 implemented)
+formal/             Lean 4 machine-checked protocol invariants (E3, E5)
 results/            run outputs, keyed by config hash + seed (gitignored)
 ```
 

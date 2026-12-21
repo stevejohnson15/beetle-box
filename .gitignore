@@ -52,3 +52,6 @@ notebooks/*
 .coverage
 htmlcov/
 coverage.xml
+
+# Lean 4 / Lake build artifacts
+formal/.lake/

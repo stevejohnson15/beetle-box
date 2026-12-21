@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Beetle-Box contributors
+
+name = "beetlebox_formal"
+version = "0.1.0"
+defaultTargets = ["BeetleBox"]
+
+[[lean_lib]]
+name = "BeetleBox"
